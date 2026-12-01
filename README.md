@@ -15,11 +15,13 @@ Check the dependency with `tmux -V`. This package does not install or bundle tmu
 From this plugin's root directory, copy the skill into Kimi Code's user skill directory:
 
 ```bash
-mkdir -p ~/.config/agents/skills
-cp -R skills/using-tmux-for-interactive-commands ~/.config/agents/skills/
+mkdir -p ~/.kimi-code/skills
+cp -R skills/using-tmux-for-interactive-commands ~/.kimi-code/skills/
 ```
 
-The resulting skill definition should be at `~/.config/agents/skills/using-tmux-for-interactive-commands/SKILL.md`, with the wrapper beside it under `scripts/`.
+The resulting skill definition should be at `~/.kimi-code/skills/using-tmux-for-interactive-commands/SKILL.md`, with the wrapper beside it under `scripts/`.
+
+Kimi Code also supports `~/.agents/skills/` for portable user skills and `.kimi-code/skills/` or `.agents/skills/` for project skills. Invoke the installed skill manually with `/skill:using-tmux-for-interactive-commands`.
 
 ## Usage examples
 
