@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "using-tmux-for-interactive-commands",
+  "version": "0.1.0",
+  "description": "Control REPLs, editors, interactive Git commands, and terminal interfaces reliably through isolated tmux sessions.",
+  "keywords": [
+    "tmux",
+    "terminal",
+    "REPL",
+    "interactive commands",
+    "automation"
+  ],
+  "author": "Jesse Vincent; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Interactive Commands with tmux",
+    "shortDescription": "Automate interactive terminal programs through tmux",
+    "longDescription": "Use detached tmux sessions to run and inspect interactive terminal programs, send controlled input, capture output, and clean up sessions reliably. Designed for Kimi on Unix-like systems with tmux installed.",
+    "developerName": "Jesse Vincent; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/obra/superpowers-lab/tree/51111f74f24058117752d9aa917cb19859f8ec86/skills/using-tmux-for-interactive-commands",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Use tmux to drive this interactive command and show me the resulting output.",
+      "Automate this REPL session without blocking my terminal, then clean up the session."
+    ],
+    "skillOverrides": {
+      "using-tmux-for-interactive-commands": {
+        "displayName": "Interactive Commands with tmux",
+        "description": "Automate interactive terminal programs through tmux"
+      }
+    }
+  },
+  "skills": "./skills/"
+}

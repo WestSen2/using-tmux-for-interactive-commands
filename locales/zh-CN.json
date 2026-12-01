@@ -1,0 +1,16 @@
+{
+  "displayName": "使用 tmux 控制交互式命令",
+  "shortDescription": "通过 tmux 自动化交互式终端程序",
+  "longDescription": "使用隔离的 tmux 分离会话运行和检查交互式终端程序，发送受控输入、捕获输出并可靠清理会话。适用于已安装 tmux 的 Unix 类系统上的 Kimi。",
+  "developerName": "Jesse Vincent；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "使用 tmux 控制这个交互式命令，并向我展示结果输出。",
+    "让这个 REPL 会话在后台自动运行，避免阻塞我的终端，完成后清理会话。"
+  ],
+  "skillOverrides": {
+    "using-tmux-for-interactive-commands": {
+      "displayName": "使用 tmux 控制交互式命令",
+      "description": "通过 tmux 自动化交互式终端程序"
+    }
+  }
+}
